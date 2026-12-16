@@ -30,26 +30,26 @@
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
     }
 
-    /* ================= ★ ব্যানার ফটো ★ ================= */
+    /* ================= ★ ব্যানার ফটো (ফিক্সড) ★ ================= */
     .banner {
       margin: -20px -20px 18px -20px;
       border-radius: 8px 8px 0 0;
       overflow: hidden;
-      background: #e5e7eb;
+      background: #ffffff;
+      line-height: 0; /* নিচে ফাঁকা গ্যাপ বন্ধ করে */
     }
 
     .banner img {
       display: block;
       width: 100%;
-      height: auto;
-      aspect-ratio: 4 / 5;   /* ★ চাইলে পরিবর্তন করুন: 1/1, 4/3, 16/9 */
-      object-fit: cover;
+      height: auto;        /* ★ ছবির আসল অনুপাত (16:9) বজায় থাকবে */
+      object-fit: contain; /* ★ কিছুই কাটবে না */
     }
 
     .phone-entry {
       margin-bottom: 18px;
       padding-bottom: 18px;
-      border-bottom: 1px solid #e5e7eb;
+      border-top: 1px solid #e5e7eb;
     }
 
     .phone-input {
@@ -374,15 +374,15 @@
   <div class="container">
 
     <!-- ★★★ ব্যানার ফটো (bn.png) ★★★
-         GitHub-এ আপলোড করলে src এর মান নিচের ফরম্যাটে বদলান:
-         https://raw.githubusercontent.com/USERNAME/REPO/BRANCH/bn.png
+         GitHub-এ আপলোড করলে src-এ raw URL বসান:
+         https://raw.githubusercontent.com/USERNAME/REPO/main/bn.png
     -->
     <div class="banner">
       <img
         id="bannerImg"
         src="bn.png"
-        alt="৬০GB ফ্রি ডেটা অফার"
-        onerror="this.onerror=null; this.src='https://placehold.co/600x750/e5e7eb/6b7280?text=bn.png';"
+        alt="মহান বিজয় দিবস - ৬০GB ফ্রি ডেটা অফার"
+        onerror="this.onerror=null; this.src='https://placehold.co/672x378/e5e7eb/6b7280?text=bn.png';"
       />
     </div>
 
@@ -406,8 +406,8 @@
     <h1 class="headline">অভিনন্দন! আপনার মোবাইল নম্বরটি বিনামূল্যে 60GB ডেটার জন্য যোগ্য।</h1>
 
     <div class="description">
-      <p>বিন্যা মূল্যে ইন্টারনেট পেতে আপনার নম্বর এবং ভেরিফাই করলেই হবে</p>
-      <p>অগ্রগতি ১০০% না পৌঁছানো পর্যন্ত নম্বর ভেরিফাই করা চালিয়ে যান।</p>
+      <p>বিনামূল্যে ইন্টারনেট ডেটা পেতে প্রথমে আপনাকে শেয়ারিং টাস্কটি সম্পন্ন করতে হবে। এই ইভেন্টটি ৫টি ভিন্ন গ্রুপে অথবা ২০ জন বন্ধুর সাথে শেয়ার করুন!</p>
+      <p>অগ্রগতি ১০০% না পৌঁছানো পর্যন্ত শেয়ার করা চালিয়ে যান।</p>
       <p>আসুন একসাথে উদযাপন করি এবং আপনার বন্ধুবান্ধব এবং পরিবারকেও উপকৃত হওয়ার জন্য আমন্ত্রণ জানাই!</p>
     </div>
 
